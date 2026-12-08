@@ -83,11 +83,11 @@
       var assets = Array.isArray(release.assets) ? release.assets : [];
 
       var apk = assets.find(function (asset) {
-        return asset.name.toLowerCase() === 'msg saver.apk'.replace(' ', '');
+        return asset.name.toLowerCase() === 'chat rewind.apk'.replace(' ', '');
       });
 
       if (!apk || !apk.browser_download_url) {
-        throw new Error('MsgSaver.apk not found.');
+        throw new Error('ChatRewind.apk not found.');
       }
 
       buttons.forEach(function (button) {
