@@ -58,12 +58,12 @@
 (function () {
   'use strict';
 
-  var repository = 'coding-world197/MsgSaver-apk';
+  var repository = 'coding-world197/ChatRewind';
   var releaseApi = 'https://api.github.com/repos/' + repository + '/releases/latest';
 
   // Direct download fallback
   var fallbackUrl = 'https://github.com/' + repository +
-    '/releases/download/v38/MsgSaver.apk';
+    '/releases/download/v38/ChatRewind';
 
   async function loadLatestAPK() {
     var buttons = document.querySelectorAll('.latest-apk-download');
