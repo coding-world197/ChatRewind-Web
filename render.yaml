@@ -1,0 +1,12 @@
+# One-click setup for Render.com: New > Blueprint > pick this repo.
+services:
+  - type: web
+    name: chatrewind-api
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://chat-rewind-eight.vercel.app,https://chatrewind.qd.je

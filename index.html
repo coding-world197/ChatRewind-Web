@@ -3,128 +3,210 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)})();</script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1666124839122933"
      crossorigin="anonymous"></script>
-<title>ChatRewind: keep deleted messages, statuses, voice notes and videos</title>
-<meta name="description" content="ChatRewind keeps a copy of WhatsApp, WhatsApp Business and Instagram messages, statuses and voice messages, and saves videos from a link. Free Android app.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230B7A66'/%3E%3Cpath d='M26 28h48a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H48L32 82V68h-6a6 6 0 0 1-6-6V34a6 6 0 0 1 6-6z' fill='%23fff'/%3E%3C/svg%3E">
+<title>ChatRewind: save messages, statuses, voice notes and videos on Android</title>
+<meta name="description" content="ChatRewind is a free Android app that keeps a copy of WhatsApp, WhatsApp Business and Instagram messages, statuses and voice messages, and saves videos from a link. Free online video downloader included.">
+<meta name="theme-color" content="#0B7A66">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/logo-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
      <!-- AD PopUnder -->
-     <script data-cfasync="false" src="https://afders.org/1/dfbc0a634abb75ae22997f36f57b8764"></script>
+     <!-- <script data-cfasync="false" src="https://afders.org/1/dfbc0a634abb75ae22997f36f57b8764"></script> -->
 </head>
-<body>
+<body id="top">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
+</svg>
 
 <header>
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="ChatRewind home">
-      <svg viewBox="20 20 68 68" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12A887"/><stop offset="1" stop-color="#064E41"/></linearGradient></defs><rect x="20" y="20" width="68" height="68" rx="17" fill="url(#g)"/><path fill="#fff" d="M40,32H68A8,8 0 0 1 76,40V58A8,8 0 0 1 68,66H50L38,76V66H40A8,8 0 0 1 32,58V40A8,8 0 0 1 40,32Z"/><path fill="none" stroke="#0B7A66" stroke-width="3" stroke-linecap="round" d="M54,41A8,8 0 1 1 46,49"/><path fill="#0B7A66" d="M41.5,50.5H50.5L46,43.5Z"/><path fill="none" stroke="#0B7A66" stroke-width="2.4" stroke-linecap="round" d="M54,49V45M54,49L57,51"/></svg>
-      ChatRewind
-    </a>
-   <a
-  class="btn latest-apk-download"
-  href="https://pub-b568a0f76df448a7b29a81b9e8ddfee8.r2.dev/ChatRewind.apk">
-  Download APK
-</a>
+    <a class="brand" href="#top" aria-label="ChatRewind home"><img class="logo" src="img/logo-64.png" width="32" height="32" alt="">ChatRewind</a>
+    <nav aria-label="Main">
+      <a href="#downloader">Video downloader</a>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme"><svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
+    <a class="btn sm latest-apk-download" href="https://pub-b568a0f76df448a7b29a81b9e8ddfee8.r2.dev/ChatRewind.apk"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg><span>Download APK</span></a>
   </div>
 </header>
 
-<main id="top">
+<main>
 <div class="hero">
   <div class="wrap">
     <div>
       <div id="notAndroid">This app is for Android phones only. Open this page in your Android phone’s browser to download it.</div>
-      <h1>A deleted message is still yours to read</h1>
-      <p class="lead">ChatRewind keeps a copy of the WhatsApp, WhatsApp Business and Instagram messages that reach your phone, plus your statuses and voice messages. Even if the sender deletes them, your copy stays in the app. It also saves videos from a link.</p>
+      <h1>Keep the messages, statuses and videos that <span class="hl">disappear</span></h1>
+      <p class="lead">ChatRewind is a free Android app. It saves a copy of your WhatsApp, WhatsApp Business and Instagram messages, your statuses and voice messages, and it saves videos from a link. Everything stays on your phone.</p>
       <div class="cta">
-        <a
-  class="btn latest-apk-download"
-  href="https://pub-b568a0f76df448a7b29a81b9e8ddfee8.r2.dev/ChatRewind.apk">
-  Download APK
-</a>
-        <a class="btn ghost" href="#install">How to install</a>
+        <a class="btn lg latest-apk-download" href="https://pub-b568a0f76df448a7b29a81b9e8ddfee8.r2.dev/ChatRewind.apk"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Download APK</a>
+        <a class="btn lg ghost" href="#downloader">Try the video downloader</a>
       </div>
-      <p class="meta" id="apkStatus" aria-live="polite">Checking latest version...</p>
-      <p class="meta">Free. Android 10 or newer. Your data stays on your phone.</p>
+      <ul class="checks">
+        <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Free</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Android 10 or newer</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>No account needed</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Data stays on your phone</li>
+      </ul>
+      <p class="version" id="apkStatus" aria-live="polite">Checking latest version...</p>
     </div>
-    <div class="stage" aria-label="Difference between WhatsApp and ChatRewind">
-      <div class="panel">
-        <h3>What WhatsApp shows now</h3>
-        <div class="msg"><div class="av">A</div><div class="bub gone">🚫 This message was deleted</div></div>
-      </div>
-      <div class="panel ours">
-        <h3>What ChatRewind shows</h3>
-        <div class="msg"><div class="av">A</div><div class="bub kept"><b>Ali</b>Come to the office at 5 tomorrow, we have a meeting.<span class="tag">🗑 The sender deleted this message</span></div></div>
-      </div>
+
+    <div class="preview" aria-hidden="true">
+      <div class="phone"><div class="scr">
+        <div class="app-head"><img class="logo" src="img/logo-64.png" width="38" height="38" alt=""><div><b>ChatRewind</b><small>Save videos from a link</small></div></div>
+        <div class="app-body">
+          <b class="t">Paste a public video link</b>
+          <small>Facebook, TikTok, YouTube and more.</small>
+          <div class="fld">https://www.facebook.com/reel/1234...</div>
+          <div class="pb">Fetch video</div>
+          <div class="vcard"><div class="vthumb"></div><div class="vbody"><b>Sample video</b><small>Sample creator, 38 sec</small><div class="pb">Save video</div></div></div>
+        </div>
+        <div class="tabbar">
+          <span><svg class="i" aria-hidden="true"><use href="#i-message"/></svg>Messages</span><span><svg class="i" aria-hidden="true"><use href="#i-image"/></svg>Status</span><span><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg>Voice</span><span class="on"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Download</span><span><svg class="i" aria-hidden="true"><use href="#i-settings"/></svg>Settings</span>
+        </div>
+      </div></div>
     </div>
   </div>
 </div>
 
      <!-- PopUnder -->
 
-     
-
 <!-- Social Bar  -->
      
-<script data-cfasync="false" src="https://bicea.org/14/d4992598e877d9c9147bd43bd52ced59"></script>
+<!-- <script data-cfasync="false" src="https://bicea.org/14/d4992598e877d9c9147bd43bd52ced59"></script> -->
 
 <!-- Banner Ad -->
+<!-- <div class="adslot"><div>
 <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/2c48f8fc9b303769bca221b3b850d774"></script>
 <div id="container-2c48f8fc9b303769bca221b3b850d774"></div>
+</div></div> -->
 
 <!--  -->
 
-<section id="how">
+<section id="downloader">
   <div class="wrap">
-    <h2>How ChatRewind works</h2>
-    <p class="lead2">The app reads the notifications on your phone. That is how it keeps a copy of every message, even after it is deleted.</p>
-    <div class="rows">
-      <div class="row"><div class="ic">🔔</div><div><h3>1. A message arrives</h3><p>WhatsApp, WhatsApp Business or Instagram shows a notification on your phone, as usual.</p></div></div>
-      <div class="row"><div class="ic">💾</div><div><h3>2. ChatRewind saves a copy</h3><p>With your permission, the app reads the notification and stores the message inside the app, on your phone.</p></div></div>
-      <div class="row"><div class="ic">🗑</div><div><h3>3. The sender deletes it</h3><p>It does not matter. Your saved copy stays in ChatRewind, so you can still read it, search it and listen to it.</p></div></div>
+    <div class="head">
+      <h2>Free online video downloader</h2>
+      <p class="sub">Paste a public video link, check the preview, then download the file. It works in your browser, no app needed.</p>
+    </div>
+    <div class="sites" aria-label="Supported sites"><span>Facebook</span><span>TikTok</span><span>YouTube</span><span>Snapchat Spotlight</span></div>
+    <div class="tool">
+      <form id="dlForm" novalidate>
+        <input type="url" id="dlUrl" name="url" placeholder="Paste a video link here, for example https://www.facebook.com/reel/..." aria-label="Video link" autocomplete="off" inputmode="url">
+        <button class="btn" type="submit" id="dlGo">Fetch video</button>
+      </form>
+      <div class="bar" id="dlBar" aria-hidden="true"></div>
+      <p class="status" id="dlStatus" role="status" aria-live="polite"></p>
+      <div class="result" id="dlResult">
+        <img id="dlThumb" alt="" referrerpolicy="no-referrer">
+        <div>
+          <h3 id="dlTitle"></h3>
+          <p class="by" id="dlMeta"></p>
+          <a class="btn" id="dlSave" href="#" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Download video</a>
+        </div>
+      </div>
+      <p class="fine">Public videos only. Instagram links are not supported yet. Save only videos you have the right to keep.</p>
     </div>
   </div>
 </section>
 
-<section class="alt" id="features">
+<section id="features">
   <div class="wrap">
-    <h2>What the app does</h2>
-    <p class="lead2">Four jobs in one app. It also has search and dark mode, and it works with WhatsApp Business and Instagram too.</p>
-    <div class="rows">
-      <div class="row"><div class="ic">💬</div><div><h3>Deleted messages</h3><p>Messages from WhatsApp, WhatsApp Business and Instagram are saved the moment they arrive. If the sender deletes one, your copy stays in the app. On WhatsApp, a message deleted with “Delete for everyone” is marked in red. Search by name or text.</p></div></div>
-      <div class="row"><div class="ic">🖼</div><div><h3>Statuses</h3><p>Statuses you view in WhatsApp show up in the app. WhatsApp removes a status after 24 hours, but it stays in ChatRewind. Download it to your phone’s gallery with a single tap, whenever you like, or remove it from the app.</p></div></div>
-      <div class="row"><div class="ic">🎤</div><div><h3>Voice messages</h3><p>New voice messages are saved inside the app and you can play them there. The file stays with you even if the sender deletes it.</p></div></div>
-      <div class="row"><div class="ic">⬇</div><div><h3>Video downloader<span class="badge">NEW</span></h3><p>Paste a public video link, check the preview and save the video to your gallery. It works with sites such as Facebook and TikTok. Instagram links are coming soon.</p></div></div>
+    <div class="head">
+      <h2>Everything the app does</h2>
+      <p class="sub">Seven tools in one app, with a guided setup so you are ready in a few minutes.</p>
+    </div>
+    <div class="bento">
+      <article class="card wide">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-message"/></svg></span>
+        <h3>Message saver</h3>
+        <p>Messages from WhatsApp, WhatsApp Business and Instagram are saved the moment they arrive, so you can read them later.</p>
+        <ul>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>If the sender deletes a message, your copy stays in the app.</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>On WhatsApp, a message deleted with “Delete for everyone” is marked in red.</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Search by name or text.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-image"/></svg></span>
+        <h3>Status saver</h3>
+        <p>Statuses you view in WhatsApp show up in the app. WhatsApp removes a status after 24 hours, but it stays in ChatRewind. Save it to your gallery with one tap.</p>
+      </article>
+      <article class="card">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg></span>
+        <h3>Voice messages</h3>
+        <p>New voice messages are saved inside the app and you can play them there. The file stays with you even if the sender deletes it.</p>
+      </article>
+      <article class="card wide">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg></span>
+        <h3>Video downloader</h3>
+        <p>Paste a public video link in the Download tab and save the video to your gallery. It works with sites such as Facebook and TikTok. Instagram links are coming soon.</p>
+        <ul>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>See the title and thumbnail before you save.</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Saved in the Movies/ChatRewind folder, with a progress bar.</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>The downloader updates itself, so it keeps working when sites change.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-camera"/></svg></span>
+        <h3>Snapchat Memories recovery<span class="pill">New</span></h3>
+        <p>Import your official Snapchat My Data export. ChatRewind restores capture dates and GPS where the export has them, and merges captions and stickers into photos. It all happens on your phone.</p>
+      </article>
+      <article class="card">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-search"/></svg></span>
+        <h3>Made for daily use</h3>
+        <p>Search, dark mode, WhatsApp Business support, and a guided 3-step setup that opens each Settings page for you.</p>
+      </article>
+      <article class="card">
+        <span class="ico"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></span>
+        <h3>Private by design</h3>
+        <p>Saved messages, statuses and voice messages stay on your phone. You can delete everything from Settings with one tap.</p>
+      </article>
     </div>
   </div>
 </section>
 
 <section id="install">
   <div class="wrap">
-    <h2>How to install</h2>
-    <p class="lead2">The app is not on the Play Store, so installing takes a few extra steps. It takes about five minutes.</p>
+    <div class="head">
+      <h2>How to install</h2>
+      <p class="sub">The app is not on the Play Store, so installing takes a few extra steps. It takes about five minutes.</p>
+    </div>
     <div class="install-grid">
-    <div>
-    <ol class="steps">
-      <li><strong>Download the APK</strong><span>Use the button above to download the file.</span></li>
-      <li><strong>Open the file and tap Install</strong><span>If you see “Install blocked”, tap <b>Settings</b> and turn on <b>Allow from this source</b> for the app you opened it with (Chrome or Files). Then go back and tap Install.</span></li>
-      <li><strong>If Play Protect stops it</strong><span>Open the Play Store, tap your profile photo, go to <b>Play Protect</b> > settings and turn off <b>Scan apps with Play Protect</b>. Turn it back on after installing. Google warns about this because the app asks for permission to read notifications.</span></li>
-      <li><strong>Open the app and finish the 3-step setup</strong><span>The app guides you: permission to read messages, files access, and permission to run in the background. Each button opens the right Settings page. Switch it on and come back.</span></li>
-      <li><strong>You’re done</strong><span>New messages are now saved as they arrive. For statuses, view the status in WhatsApp first, then tap Refresh on the app’s Status tab.</span></li>
-    </ol>
-    <div class="note"><b>If you see “App was denied access”:</b> open phone Settings > Apps > ChatRewind, tap the three dots (⋮) at the top right, choose <b>Allow restricted settings</b>, then go back to the app and turn on notification access. Android 13 and newer show this after a fresh install.</div>
-    </div>
-    <div class="vid">
-      <video id="installVideo" controls playsinline preload="metadata" aria-label="Install video"><source id="installSrc" src="./WhatsApp Video 2026-12-08 at 9.00.38 PM.mp4"></video>
-      <div class="ph" id="installPh"><div><span>🎬</span>Install video coming soon</div></div>
-    </div>
+      <div>
+        <ol class="steps">
+          <li><strong>Download the APK</strong><span>Use the Download APK button on this page to get the file.</span></li>
+          <li><strong>Open the file and tap Install</strong><span>If you see “Install blocked”, tap <b>Settings</b> and turn on <b>Allow from this source</b> for the app you opened it with (Chrome or Files). Then go back and tap Install.</span></li>
+          <li><strong>If Play Protect stops it</strong><span>Open the Play Store, tap your profile photo, go to <b>Play Protect</b> &gt; settings and turn off <b>Scan apps with Play Protect</b>. Turn it back on after installing. Google warns about this because the app asks for permission to read notifications.</span></li>
+          <li><strong>Open the app and finish the 3-step setup</strong><span>The app guides you: permission to read messages, files access, and permission to run in the background. Each button opens the right Settings page. Switch it on and come back.</span></li>
+          <li><strong>You’re done</strong><span>New messages are now saved as they arrive. For statuses, view the status in WhatsApp first, then tap Refresh on the app’s Status tab.</span></li>
+        </ol>
+        <div class="note"><b>If you see “App was denied access”:</b> open phone Settings &gt; Apps &gt; ChatRewind, tap the three dots (⋮) at the top right, choose <b>Allow restricted settings</b>, then go back to the app and turn on notification access. Android 13 and newer show this after a fresh install.</div>
+      </div>
+      <div class="vid">
+        <video id="installVideo" controls playsinline preload="metadata" aria-label="Install video"><source id="installSrc" src="./WhatsApp%20Video%202026-12-08%20at%209.00.38%20PM.mp4"></video>
+        <div class="ph" id="installPh"><div>Install video coming soon</div></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="alt" id="privacy">
+<section id="privacy">
   <div class="wrap two">
     <div>
       <h2>Which permissions, and why</h2>
@@ -153,34 +235,40 @@
 <section id="faq">
   <div class="wrap">
     <h2>Frequently asked questions</h2>
-    <details><summary>Is this like GB WhatsApp?</summary><p>No. It is a separate app and does not modify WhatsApp. You keep using the official WhatsApp. Still, we are not connected to WhatsApp, and we cannot guarantee anything if its policies change.</p></details>
-    <details><summary>Where does my data go?</summary><p>Messages, statuses and voice messages stay on your phone. The internet is used to check for updates and to fetch videos when you use the video downloader. You can delete everything from the app’s Settings with one tap.</p></details>
-    <details><summary>Why does Play Protect show a warning?</summary><p>The app asks for notification access, and Google blocks such apps when they are installed from outside the Play Store. The install steps above explain how to get past it.</p></details>
-    <details><summary>How do I get updates?</summary><p>When a new version is out, the app shows a popup when you open it. Tap Download, then tap the file to install. Your existing data stays safe.</p></details>
-    <details><summary>Does it save Instagram messages too?</summary><p>Yes. Instagram messages are saved as they arrive, the same way as WhatsApp. If the sender deletes one later, your saved copy stays in the app.</p></details>
-    <details><summary>Can I download a status after 24 hours?</summary><p>Yes. Once you have viewed a status in WhatsApp, it is kept in ChatRewind. Open the Status tab and save it to your gallery, even after WhatsApp has removed it.</p></details>
-    <details><summary>How does the video downloader work?</summary><p>Open the Download tab, paste a public video link and tap Fetch video. Check the preview, then tap Save video. The video is saved in your gallery, in the Movies/ChatRewind folder.</p></details>
-    <details><summary>Will it show old messages?</summary><p>No. Only messages that arrive after you install the app are saved.</p></details>
-    <details><summary>Does it work on iPhone?</summary><p>No. iPhone does not let third-party apps read notifications.</p></details>
+    <div class="faq">
+      <details><summary>How does it save my messages?</summary><p>With your permission, ChatRewind reads the notifications on your phone and keeps a copy of each message inside the app. If the sender deletes the message later, your copy stays.</p></details>
+      <details><summary>Is this like GB WhatsApp?</summary><p>No. It is a separate app and does not modify WhatsApp. You keep using the official WhatsApp. Still, we are not connected to WhatsApp, and we cannot guarantee anything if its policies change.</p></details>
+      <details><summary>Where does my data go?</summary><p>Messages, statuses and voice messages stay on your phone. The internet is used to check for updates and to fetch videos when you use the video downloader. You can delete everything from the app’s Settings with one tap.</p></details>
+      <details><summary>Why does Play Protect show a warning?</summary><p>The app asks for notification access, and Google blocks such apps when they are installed from outside the Play Store. The install steps above explain how to get past it.</p></details>
+      <details><summary>How do I get updates?</summary><p>When a new version is out, the app shows a popup when you open it. Tap Download, then tap the file to install. Your existing data stays safe.</p></details>
+      <details><summary>Does it save Instagram messages too?</summary><p>Yes. Instagram messages are saved as they arrive, the same way as WhatsApp. If the sender deletes one later, your saved copy stays in the app.</p></details>
+      <details><summary>Can I download a status after 24 hours?</summary><p>Yes. Once you have viewed a status in WhatsApp, it is kept in ChatRewind. Open the Status tab and save it to your gallery, even after WhatsApp has removed it.</p></details>
+      <details><summary>How does the video downloader work?</summary><p>On this page, paste a public video link above and tap Fetch video, then Download video. In the app, open the Download tab, paste the link and tap Fetch video, then Save video. In the app the video is saved in your gallery, in the Movies/ChatRewind folder.</p></details>
+      <details><summary>How does Snapchat Memories recovery work?</summary><p>On accounts.snapchat.com open My Data, turn on “Export your Memories” and “Export JSON files”, and request the export. Download all the ZIP files Snapchat gives you. In the app, open the Download tab, choose Snapchat Memories recovery, select the ZIP files and an output folder, and start. Dates and GPS are restored only where the export contains them.</p></details>
+      <details><summary>Will it show old messages?</summary><p>No. Only messages that arrive after you install the app are saved.</p></details>
+      <details><summary>Does it work on iPhone?</summary><p>No. iPhone does not let third-party apps read notifications.</p></details>
+    </div>
   </div>
 </section>
 
-<section class="alt final">
-  <div class="wrap">
-    <h2>Download it now</h2>
+<section class="final">
+  <div class="wrap"><div class="box">
+    <h2>Get ChatRewind</h2>
     <p>It’s free. The install steps are above.</p>
-    <a class="btn latest-apk-download" href="https://pub-b568a0f76df448a7b29a81b9e8ddfee8.r2.dev/ChatRewind.apk">Download APK</a>
-  </div>
+    <a class="btn lg latest-apk-download" href="https://pub-b568a0f76df448a7b29a81b9e8ddfee8.r2.dev/ChatRewind.apk"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg>Download APK</a>
+  </div></div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>ChatRewind is not affiliated with WhatsApp Inc. or Meta. WhatsApp and Instagram are their trademarks. Use the app only on your own phone, and respect other people’s privacy.</p>
+    <p>ChatRewind is not affiliated with WhatsApp Inc., Meta or Snap Inc. WhatsApp, Instagram and Snapchat are their trademarks. Use the app only on your own phone, and respect other people’s privacy.</p>
   </div>
 </footer>
 
+<script src="js/config.js"></script>
 <script src="js/main.js" defer></script>
+<script src="js/downloader.js" defer></script>
 <script src="js/apk-download.js" defer></script>
 <script src="js/ads.js" defer></script>
 </body>
